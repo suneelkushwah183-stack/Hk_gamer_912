@@ -1,0 +1,16 @@
+{
+  "name": "hk-gamer-912",
+  "version": "1.0.0",
+  "description": "Hk_gamer_912 Discord Music Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "@discordjs/voice": "^0.18.0",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.2.0"
+  }
+}
+
